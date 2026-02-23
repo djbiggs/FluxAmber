@@ -1,0 +1,176 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# =========================
+# PyTorch / Deep Learning
+# =========================
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.h5
+*.hdf5
+*.onnx
+checkpoints/
+outputs/
+runs/
+logs/
+*.log
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints
+*.ipynb
+
+# =========================
+# IDE / Editor
+# =========================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# =========================
+# Environment
+# =========================
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+conda-meta/
+*.local
+
+# =========================
+# OS Generated
+# =========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# =========================
+# Data & Results
+# =========================
+data/
+datasets/
+*.csv
+*.json
+!configs/*.json
+results/
+predictions/
+visualizations/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.tif
+!docs/*.png
+!docs/*.jpg
+!assets/*.png
+!assets/*.jpg
+
+# =========================
+# Model Weights
+# =========================
+weights/
+pretrained/
+*.bin
+
+# =========================
+# Cache
+# =========================
+.cache/
+*.cache
+wandb/
+mlruns/
+tensorboard/
+
+# =========================
+# Temporary Files
+# =========================
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# =========================
+# Testing
+# =========================
+.coverage
+.pytest_cache/
+htmlcov/
+.tox/
+.nox/
+
+# =========================
+# Documentation
+# =========================
+docs/_build/
+site/
+
+# =========================
+# Secrets (IMPORTANT!)
+# =========================
+*.pem
+*.key
+secrets.yaml
+secrets.yml
+.secrets
+credentials.json
+config.local.yaml
+
+# =========================
+# Large Files
+# =========================
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# =========================
+# Profiling
+# =========================
+*.prof
+*.lprof

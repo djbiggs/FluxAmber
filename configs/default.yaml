@@ -1,0 +1,84 @@
+# Fluxamba Default Configuration
+# ================================
+
+# Model Configuration
+model:
+  name: "Fluxamba"
+  variant: "tiny"  # tiny, small, base
+  num_classes: 1
+  
+  # Module switches (for ablation studies)
+  use_asg: true    # Anisotropic Structural Gate
+  use_pmf: true    # Prior-Modulated Flow  
+  use_hsr: true    # Hierarchical Spatial Rectifier
+  use_hffu: true   # High-Fidelity Focus Unit
+  
+  # Head type
+  head_type: "bmf"  # baseline, bmf (Boundary-Modulated Fusion), mfs
+  
+  # PMF (Prior-Modulated Flow) Configuration
+  pmf:
+    d_state: 16
+    d_conv: 4
+    expand: 2
+    n_registers: 4
+    scan_strategy: "sass"  # sass, parallel, diag, snake
+
+# Data Configuration
+data:
+  img_size: 512
+  train_split: "train"
+  val_split: "val"
+  test_split: "test"
+  
+  # Augmentation
+  augment:
+    horizontal_flip: true
+    vertical_flip: true
+    rotation: true
+    color_jitter: false
+
+# Training Configuration
+training:
+  epochs: 100
+  batch_size: 8
+  
+  # Optimizer
+  optimizer:
+    name: "adamw"
+    lr: 1.0e-4
+    weight_decay: 1.0e-4
+    betas: [0.9, 0.999]
+  
+  # Learning rate scheduler
+  scheduler:
+    name: "cosine"  # cosine, step, poly
+    warmup_epochs: 5
+    min_lr: 1.0e-6
+  
+  # Loss function
+  loss:
+    name: "combined"  # bce, dice, combined, focal
+    bce_weight: 1.0
+    dice_weight: 1.0
+  
+  # Mixed precision
+  amp: true
+  
+  # Checkpointing
+  save_interval: 10
+  eval_interval: 1
+
+# System Configuration
+system:
+  device: "cuda"
+  num_workers: 4
+  seed: 42
+  output_dir: "outputs"
+
+# Logging
+logging:
+  level: "INFO"
+  tensorboard: true
+  wandb: false
+  wandb_project: "fluxamba"

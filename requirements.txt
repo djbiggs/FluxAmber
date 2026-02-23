@@ -1,0 +1,46 @@
+# ===========================================
+# Fluxamba Requirements
+# ===========================================
+# Tested with: Python 3.10, CUDA 12.0/12.4
+# GPU: NVIDIA GeForce RTX 3090 24GB
+
+# ============ Core Dependencies ============
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.24.0
+opencv-python>=4.8.0
+Pillow>=9.0.0
+tqdm>=4.65.0
+PyYAML>=6.0
+
+# ============ Mamba SSM ============
+# Install from source for best compatibility:
+# pip install mamba-ssm causal-conv1d
+# Or clone and install:
+# git clone https://github.com/state-spaces/mamba.git
+# cd mamba && pip install .
+mamba-ssm>=1.2.0
+causal-conv1d>=1.2.0
+
+# ============ Vision Backbone ============
+timm>=0.9.0
+einops>=0.7.0
+
+# ============ Metrics & Logging ============
+scikit-learn>=1.2.0
+tensorboard>=2.14.0
+
+# ============ Optional: Visualization ============
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# ============ Optional: W&B Logging ============
+# wandb>=0.15.0
+
+# ============ Optional: Augmentation ============
+albumentations>=1.3.0
+
+# ============ Development ============
+# pytest>=7.0.0
+# black>=23.0.0
+# flake8>=6.0.0
